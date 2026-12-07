@@ -27,3 +27,15 @@ I am building an infinite-canvas AI generation space inspired by Jimeng (Dreamin
 I hope to keep building this with **Grok Build** and **Imagine**, and to create more cinematic AI video works along the way.
 
 希望用 Grok Build 和 Imagine 继续把它做下去。
+
+
+## More AI video works / 更多 AI 视频作品
+
+Short realistic AI videos (10s each) directed with detailed storyboards — camera movement, wardrobe, light, ambient sound and explicit negatives. Click a title to play/download the video.
+
+- [snowboard-grab-ai-video.mp4](https://raw.githubusercontent.com/daidicoming/ai-video-works/main/snowboard-grab-ai-video.mp4) — Snowboarder airborne grab, alpine resort (1280×720, 24fps)
+- [mecha-girl-vertical-ai-video.mp4](https://raw.githubusercontent.com/daidicoming/ai-video-works/main/mecha-girl-vertical-ai-video.mp4) — Mecha girl six-shot montage, vertical (720×1280, 24fps)
+- [wuzhen-rainy-morning-ai-video.mp4](https://raw.githubusercontent.com/daidicoming/ai-video-works/main/wuzhen-rainy-morning-ai-video.mp4) — Wuzhen Xizha canal after rain, one-take handheld walk (1280×720, 24fps)
+- [ferry-window-ai-video.mp4](https://raw.githubusercontent.com/daidicoming/ai-video-works/main/ferry-window-ai-video.mp4) — Ferry window close-up, misty morning (1280×720, 24fps)
+
+Also building an infinite-canvas AI generation space (image/video nodes, audio reference) inspired by Jimeng AI. Hoping to keep building with Grok Build / Imagine.
